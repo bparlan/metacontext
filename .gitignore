@@ -26,11 +26,11 @@ venv/
 *.venv/
 **/.venv/
 env/
-*.env/
 
 # Local environment variable files (secrets, tokens, keys)
 .env
 .human
+
 # Python bytecode (covers all subdirectories)
 __pycache__/
 *.pyc
@@ -54,8 +54,6 @@ pyrightconfig.json
 *~
 
 # Machine-local config
-.mise.toml
-mise.toml
 .mise/
 .mise.tools.*
 .mise-jobs/
@@ -73,7 +71,9 @@ pnpm-lock.yaml
 docs/archived/
 docs/diagrams/
 filetree.json
-schema.json__pycache__/
+schema.json
+
+__pycache__/
 *.bak
 skills/evolve-skills/health/
 
@@ -89,4 +89,6 @@ docs/*.pptx
 verification_fixture_*.md
 mock_ledger_*.md
 sample_spec.md
-sample_verification.md*.dmg
+sample_verification.md
+
+*.dmg
