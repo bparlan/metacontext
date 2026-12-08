@@ -1,0 +1,19 @@
+[tools]
+python = "3.12"
+uv = "latest"
+just = "latest"
+
+[env]
+NON_INTERACTIVE = "1"
+
+[[alias]]
+name = "check"
+cmd = "just check"
+
+[[alias]]
+name = "gate"
+cmd = "just gate"
+
+[[alias]]
+name = "setup"
+cmd = "just setup"
